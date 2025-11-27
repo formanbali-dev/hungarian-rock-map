@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Omega",
+    "years": "1962–2020",
+    "style": "progresszív, pszichedelikus",
+    "members": [
+      "Kóbor János",
+      "Benko László",
+      "Mihály Tamás",
+      "Molnár György",
+      "Debreczeni Ferenc"
+    ],
+    "albums": [
+      "10 000 lépés (1969)",
+      "Éjszakai országút (1970)",
+      "Omega III (1974)"
+    ],
+    "topSongs": [
+      "Gyöngyhajú lány",
+      "Petróleumlámpa",
+      "Éjféli koncert"
+    ],
+    "influences": [
+      "Pink Floyd",
+      "Hawkwind",
+      "Yes"
+    ]
+  },
+  {
+    "name": "LGT",
+    "years": "1971–1992",
+    "style": "jazz-rock, art-rock",
+    "members": [
+      "Presser Gábor",
+      "Somló Tamás",
+      "Sarkadi László",
+      "Karácsony János",
+      "Solti János"
+    ],
+    "albums": [
+      "Locomotiv GT (1971)",
+      "Ringasd el magad (1972)",
+      "Mindig magasabbra (1975)"
+    ],
+    "topSongs": [
+      "Ringasd el magad",
+      "Embertelen dal",
+      "Mindenki"
+    ],
+    "influences": [
+      "Steely Dan",
+      "Chicago",
+      "Traffic"
+    ]
+  }
+]
